@@ -425,3 +425,6 @@ html{scroll-behavior:auto}
 *,*:before,*:after{animation:none!important;transition:none!important}
 .rv,.chips .chip{opacity:1;transform:none}
 }
+
+
+@media (min-width:1021px) and (max-width:1200px){header nav a{white-space:nowrap;padding-left:9px;padding-right:9px;font-size:.9rem}}
