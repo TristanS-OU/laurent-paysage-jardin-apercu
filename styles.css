@@ -428,3 +428,5 @@ html{scroll-behavior:auto}
 
 
 @media (min-width:1021px) and (max-width:1200px){header nav a{white-space:nowrap;padding-left:9px;padding-right:9px;font-size:.9rem}}
+
+.presta li:last-child:nth-child(odd){grid-column:1/-1}
