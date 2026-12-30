@@ -34,7 +34,7 @@
   d.addEventListener('click', function (e) { if (e.target.closest('a[href^="tel:"]')) track({ event: 'phone_click' }); });
 
   /* Cookies : Google Tag Manager (Analytics, Pixel Meta) n'est chargé qu'après accord, et seulement sur le vrai domaine. */
-  var LIVE = /(^|\.)laurent-paysage-jardin\.fr$/.test(location.hostname), GTM = '', K = 'lpj-cookies', choix = null, charge = false;
+  var LIVE = /(^|\.)lpj-paysagisme\.fr$/.test(location.hostname), GTM = '', K = 'lpj-cookies', choix = null, charge = false;
   try { choix = JSON.parse(localStorage.getItem(K)); } catch (e) {}
   function gtag() { dataLayer.push(arguments); }
   function droits(s) { var a = s.mesure ? 'granted' : 'denied', p = s.pub ? 'granted' : 'denied'; return { analytics_storage: a, ad_storage: p, ad_user_data: p, ad_personalization: p }; }
